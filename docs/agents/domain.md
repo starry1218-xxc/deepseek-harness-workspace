@@ -19,11 +19,12 @@ Single-context repo (this repo):
 /
 ├── AGENTS.md
 ├── GLOSSARY.md              ← one glossary, shared by the whole repo
-├── docs/
-│   ├── adr/                 ← architecture decisions
-│   └── agents/              ← issue tracker / triage labels / domain docs config
-└── .scratch/                ← issues and specs (local markdown tracker)
+└── docs/
+    ├── adr/                 ← architecture decisions
+    └── agents/              ← issue tracker / triage labels / domain docs config
 ```
+
+Issues and specs live in this repo's GitHub Issues, not in files here.
 
 `GLOSSARY-MAP.md` and per-context `GLOSSARY.md` files exist only in multi-context repos. This repo has none; do not create them.
 
