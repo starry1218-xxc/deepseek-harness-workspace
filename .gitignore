@@ -1,0 +1,6 @@
+# 这个仓库只跟踪技能配置（AGENTS.md 与 docs/），
+# 不跟踪 DeepSeek Harness 安装目录里的 exe / dll / 资源等文件。
+/*
+!/.gitignore
+!/AGENTS.md
+!/docs/
